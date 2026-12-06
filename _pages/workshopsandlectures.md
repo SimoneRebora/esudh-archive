@@ -29,6 +29,21 @@ toc_icon: "calendar"
 
 ## Lectures
 
-The ESU also represents the opportunity to listen to conferences on various topics of Digital Humanities. Representatives from Clarin Trainers' Network as well as from Humanistica have already confirmed their presence.  
- 
-[Top]({{ '/WorkshopsandLectures/' | relative_url }})
+The ESU also represents the opportunity to listen to conferences on various topics of Digital Humanities.  
+
+{% assign sorted_lectures = site.data.lectures | sort: "title" %}
+
+{% for lecture in sorted_lectures %}
+{% if lecture.hidden %} {% continue %} {% endif %}
+### {{ lecture.title }} 
+**Speaker:** {% for instructor_name in lecture.speakers -%}
+  {%- comment -%} We slugify the name to match the ID on the instructors page {%- endcomment -%}
+  <a href="{{ '/speakers/' | relative_url }}#{{ instructor_name | slugify }}">{{ instructor_name }}</a>{%- unless forloop.last -%}, {%- endunless -%}
+{%- endfor -%}<br>
+**Time:** {{ lecture.when }}<br>
+**Abstract:**
+{{ lecture.abstract | markdownify }}
+
+[Top]({{ page.url | relative_url }})
+
+{% endfor %}
