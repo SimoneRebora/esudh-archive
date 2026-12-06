@@ -11,6 +11,7 @@
   surname: "Bia"
   affiliation: "Miguel Hernández University, Spain"
   steering: true
+  steering_role: "Elected member"
   bio: |
     Alejandro Bia is a lecturer at the Department of Statistics, Mathematics and Computer Science and a researcher at the Institute for Mathematics, Data Science and Artificial Intelligence, both at the Miguel Hernández University (Elche, Spain). He was Vice Dean of Business Statistics at UMH (2019-2023).
     He holds a PhD in Computer Science from the University of Alicante, a MSc and a BS in Computer Science from ORT University, a Diploma in Computing and Information Systems from Oxford University, and a diploma of Expert in Technological Innovation in Education from the Miguel Hernández University.
@@ -45,6 +46,7 @@
   surname: "Netzer"
   affiliation: "Hebrew University, Israel"
   steering: true
+  steering_role: "Elected member"
   bio: |
     Yael Netzer, Chief Director of Research, Center for Digital Humanities,  Hebrew University, Jerusalem; Archive Management at Edut 710; Consultant, Digital Humanities Lab, Haifa University. Netzer holds a PhD in Computer Science and Computational LInguistics, MA studies in Hebrew Literature at Ben Gurion University. In recent years, Netzer develops and implements methods for digital personal and non-institutional archives, and is most interested in knowledge representation for archives, libraries and for the humanities.
   url: ""
@@ -53,6 +55,7 @@
   surname: "Puscasiu"
   hidden: true
   steering: true
+  steering_role: "Vice chair"
   affiliation: "*vice-chair*; Babeș-Bolyai University Cluj-Napoca, Romania"
   bio: |
     Voica Pușcașiu is a Lecturer in Modern and Contemporary Art History at Babeș-Bolyai University Cluj-Napoca and is determined to broaden the classical curricula towards methods belonging to the Digital Humanities. Her main research interests are sociological approaches to art in public spaces and conceptualizing through data visualization, particularly digital interactive cartography.
@@ -62,6 +65,7 @@
   surname: "Seļa"
   hidden: true
   steering: true
+  steering_role: "Elected member"
   affiliation: "Czech Academy of Sciences, Czech Republic"
   bio: |
     Artjoms Šeļa is an Assistant Professor at the Department of Methodology at IJP PAN and member of the Computational Stylistics Group. He works in computational literary studies, with a primary focus on history and morphology of European verse; his interests include study of historical change in culture, statistical modeling and digital-born manuscripts. Currently involved in the CLS INFRA project as a researcher. He taught multiple workshops and university courses on computational text analysis and digital humanities.
@@ -87,6 +91,7 @@
   surname: "Rebora"
   affiliation: "*chair*; University of Verona, Italy"
   steering: true
+  steering_role: "Chair"
   bio: |
     Simone Rebora is an associate professor of comparative literature at the University of Verona. As a postdoc, he worked at the Universities of Mainz, Bielefeld, Göttingen, and Basel. His main research interests are theory and history of literary historiography, reader response studies, and computational literary studies. His essays have been published in journals such as “PLOS ONE”, “Digital Scholarship in the Humanities”, and “Modern Language Notes”. In 2026, he will publish the monograph *Computational Literary Studies. Theory and Methods* (Routledge). He is currently chair of the “Digital Literary Studies” Special Interest Group (SIG-DLS) of the Alliance of Digital Humanities Organizations (ADHO) and chairperson of the “Digital Comparative Literature” Research Committee of the International Comparative Literature Association (ICLA DCL).
   url: "https://www.dlls.univr.it/?ent=persona&id=19903"
@@ -101,6 +106,7 @@
 - name: "Anna Kryvenko"
   surname: "Kryvenko"
   steering: true
+  steering_role: "Elected member"
   affiliation: "Institute of Contemporary History, Slovenia"
   bio: |
     Anna Kryvenko is Research Associate at the Digital Humanities Group, Institute of Contemporary History (Ljubljana, Slovenia). She holds a PhD in linguistics and has over 15 years of experience teaching corpus analysis, discourse studies and lexical semantics at the university level. Her research interests include comparative modern diachronic corpus-assisted discourse studies with a focus on metadata-enriched transcripts applied to parliamentary discourse in times of crisis, wartime oral history, national identity and group belonging in the context of Europeanisation, master narratives, competing frames and multimodal metaphor in political discourse. Currently she is a researcher for the projects OSCARS Open Science cascading grant project Comparing agenda settings across parliaments via the ParlaMint dataset (ParlaCAP) (Horizon Europe) and Parliament in the Age of Europeanisation: the Czech Republic and Slovenia (ParlAgE) (ARIS, J6-60112) as well as the programme Digital Humanities: resources, tools and methods (ARIS, P6-0436). 
@@ -160,6 +166,7 @@
   surname: "Burr"
   hidden: true
   steering: true
+  steering_role: "Honorary member"
   affiliation: "*honorary member*; Em. prof. University of Leipzig, founder of the ESU"
   bio: |
   url: ""
@@ -168,6 +175,7 @@
   surname: "Cotoc"
   hidden: true
   steering: true
+  steering_role: "Ex-officio member"
   affiliation: "*ex-officio member*; Babeş-Bolyai University, Romania"
   bio: |
   url: ""
@@ -176,6 +184,7 @@
   surname: "Spagnoli"
   hidden: true
   steering: true
+  steering_role: "Previous ESU LO"
   affiliation: "University Marie et Louis Pasteur, France"
   bio: |
   url: ""
@@ -192,6 +201,7 @@
   surname: "Zuanni"
   hidden: true
   steering: true
+  steering_role: "Ex-officio member"
   affiliation: "*ex-officio member*; University for Continuing Education Krems / Chair of EADH"
   bio: |
     Chiara Zuanni is a full professor of Digital Cultures and Digital Humanities at the University for Continuing Education Krems (since September 2025), Chair of the European Association for Digital Humanities (since April 2026), and an associate professor in digital humanities, museology-focused, at the University of Graz (since 2018), where she also completed an Habilitation in digital humanities, researching practices and uses surrounding museum data (2024). She has a PhD in museology from the University of Manchester (2016), and a BA in Classics and MA in Archaeology from the University of Bologna. Her research interests focus on the construction of knowledge in museums with digital methods, museum data practices, 3D and data-driven research methods in cultural heritage collections, and digital audience research.
@@ -201,6 +211,7 @@
   surname: "Misersky"
   hidden: true
   steering: true
+  steering_role: "Ex-officio member"
   affiliation: "*ex-officio member*; CLARIN-ERIC"
   bio: |
   url: ""
@@ -209,6 +220,7 @@
   surname: "Rosina"
   hidden: true
   steering: true
+  steering_role: "Student representative"
   affiliation: "*student representative*; King's College London, UK"
   bio: |
   url: ""
