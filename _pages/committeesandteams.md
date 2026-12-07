@@ -41,7 +41,7 @@ The European Summer University in Digital Humanities "Culture and Technology" (E
 {{ member.name }} ({{ member.affiliation }})<br>
 {%- endfor %}
 
-### Honorary and Ex-officio Members (non-voting)
+### Honorary and Ex-officio Members
 
 {% assign committee_members = site.data.instructors | where: "steering", true | sort: "surname" %}
 {%- for member in committee_members -%}
