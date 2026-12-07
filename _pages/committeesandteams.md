@@ -13,7 +13,7 @@ The European Summer University in Digital Humanities "Culture and Technology" (E
 
 {% assign committee_members = site.data.instructors | where: "steering", true | where: "steering_role", "chair" | sort: "surname" %}
 {%- for member in committee_members -%}
-{{ member.name }} — *Chair* ({{ member.affiliation }})<br>
+{{ member.name }} — *chair* ({{ member.affiliation }})<br>
 {%- endfor %}
 {% assign committee_members = site.data.instructors | where: "steering", true | where: "steering_role", "vice-chair" | sort: "surname" %}
 {%- for member in committee_members -%}
