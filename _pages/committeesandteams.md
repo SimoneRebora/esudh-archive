@@ -13,11 +13,11 @@ The European Summer University in Digital Humanities "Culture and Technology" (E
 
 {% assign committee_members = site.data.instructors | where: "steering", true | where: "steering_role", "Chair" | sort: "surname" %}
 {%- for member in committee_members -%}
-{{ member.name }} ({{ member.affiliation }})<br>
+{{ member.name }} - Chair ({{ member.affiliation }})<br>
 {%- endfor %}
 {% assign committee_members = site.data.instructors | where: "steering", true | where: "steering_role", "Vice chair" | sort: "surname" %}
 {%- for member in committee_members -%}
-{{ member.name }} ({{ member.affiliation }})<br>
+{{ member.name }} - Vice-chair ({{ member.affiliation }})<br>
 {%- endfor %}
 
 ### Elected Members
@@ -29,7 +29,7 @@ The European Summer University in Digital Humanities "Culture and Technology" (E
 
 ### Local Organizer Representatives
 
-{% assign committee_members = site.data.instructors | where: "steering", true | where: "steering_role", "Previous ESU LO" | sort: "surname" %}
+{% assign committee_members = site.data.instructors | where: "steering", true | where: "steering_role", "ESU LO" | sort: "surname" %}
 {%- for member in committee_members -%}
 {{ member.name }} ({{ member.affiliation }})<br>
 {%- endfor %}
@@ -43,8 +43,9 @@ The European Summer University in Digital Humanities "Culture and Technology" (E
 
 ### Honorary and Ex-officio Members (non-voting)
 
+{% assign committee_members = site.data.instructors | where: "steering", true | sort: "surname" %}
 {%- for member in committee_members -%}
   {%- if member.steering_role == "Honorary member" or member.steering_role == "Ex-officio member" -%}
-{{ member.name }} ({{ member.affiliation }})<br>
+{{ member.name }} - {{ member.steering_role }} ({{ member.affiliation }})<br>
   {%- endif -%}
 {%- endfor %}

@@ -56,7 +56,7 @@
   hidden: true
   steering: true
   steering_role: "Vice chair"
-  affiliation: "*vice-chair*; Babeș-Bolyai University Cluj-Napoca, Romania"
+  affiliation: "Babeș-Bolyai University Cluj-Napoca, Romania"
   bio: |
     Voica Pușcașiu is a Lecturer in Modern and Contemporary Art History at Babeș-Bolyai University Cluj-Napoca and is determined to broaden the classical curricula towards methods belonging to the Digital Humanities. Her main research interests are sociological approaches to art in public spaces and conceptualizing through data visualization, particularly digital interactive cartography.
   url: ""
@@ -89,7 +89,7 @@
 
 - name: "Simone Rebora"
   surname: "Rebora"
-  affiliation: "*chair*; University of Verona, Italy"
+  affiliation: "University of Verona, Italy"
   steering: true
   steering_role: "Chair"
   bio: |
@@ -167,7 +167,7 @@
   hidden: true
   steering: true
   steering_role: "Honorary member"
-  affiliation: "*honorary member*; Em. prof. University of Leipzig, founder of the ESU"
+  affiliation: "Em. prof. University of Leipzig, founder of the ESU"
   bio: |
   url: ""
 
@@ -176,7 +176,7 @@
   hidden: true
   steering: true
   steering_role: "Ex-officio member"
-  affiliation: "*ex-officio member*; Babeş-Bolyai University, Romania"
+  affiliation: "Babeş-Bolyai University, Romania"
   bio: |
   url: ""
 
@@ -184,7 +184,7 @@
   surname: "Spagnoli"
   hidden: true
   steering: true
-  steering_role: "Previous ESU LO"
+  steering_role: "ESU LO"
   affiliation: "University Marie et Louis Pasteur, France"
   bio: |
   url: ""
@@ -193,7 +193,7 @@
   surname: "Benkaiouche"
   hidden: true
   steering: false
-  affiliation: "*student representative*; Simon Fraser University, Canada"
+  affiliation: "Simon Fraser University, Canada"
   bio: |
   url: ""
 
@@ -202,7 +202,7 @@
   hidden: true
   steering: true
   steering_role: "Ex-officio member"
-  affiliation: "*ex-officio member*; University for Continuing Education Krems / Chair of EADH"
+  affiliation: "University for Continuing Education Krems / Chair of EADH"
   bio: |
     Chiara Zuanni is a full professor of Digital Cultures and Digital Humanities at the University for Continuing Education Krems (since September 2025), Chair of the European Association for Digital Humanities (since April 2026), and an associate professor in digital humanities, museology-focused, at the University of Graz (since 2018), where she also completed an Habilitation in digital humanities, researching practices and uses surrounding museum data (2024). She has a PhD in museology from the University of Manchester (2016), and a BA in Classics and MA in Archaeology from the University of Bologna. Her research interests focus on the construction of knowledge in museums with digital methods, museum data practices, 3D and data-driven research methods in cultural heritage collections, and digital audience research.
   url: ""
@@ -212,7 +212,7 @@
   hidden: true
   steering: true
   steering_role: "Ex-officio member"
-  affiliation: "*ex-officio member*; CLARIN-ERIC"
+  affiliation: "CLARIN-ERIC"
   bio: |
   url: ""
 
@@ -221,6 +221,6 @@
   hidden: true
   steering: true
   steering_role: "Student representative"
-  affiliation: "*student representative*; King's College London, UK"
+  affiliation: "King's College London, UK"
   bio: |
   url: ""
