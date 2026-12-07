@@ -15,15 +15,36 @@ The European Summer University in Digital Humanities "Culture and Technology" (E
 {%- for member in committee_members -%}
 {{ member.name }} ({{ member.affiliation }})<br>
 {%- endfor %}
-
 {% assign committee_members = site.data.instructors | where: "steering", true | where: "steering_role", "Vice chair" | sort: "surname" %}
 {%- for member in committee_members -%}
 {{ member.name }} ({{ member.affiliation }})<br>
 {%- endfor %}
 
-### Elected members
+### Elected Members
 
-{% assign committee_members = site.data.instructors | where: "steering", true | sort: "surname" %}
+{% assign committee_members = site.data.instructors | where: "steering", true | where: "steering_role", "Elected member" | sort: "surname" %}
 {%- for member in committee_members -%}
-{{ member.name }} <mark>{{ member.steering_role }}</mark>({{ member.affiliation }})<br>
+{{ member.name }} ({{ member.affiliation }})<br>
+{%- endfor %}
+
+### Local Organizer Representatives
+
+{% assign committee_members = site.data.instructors | where: "steering", true | where: "steering_role", "Previous ESU LO" | sort: "surname" %}
+{%- for member in committee_members -%}
+{{ member.name }} ({{ member.affiliation }})<br>
+{%- endfor %}
+
+### Student Representative
+
+{% assign committee_members = site.data.instructors | where: "steering", true | where: "steering_role", "Student representative" | sort: "surname" %}
+{%- for member in committee_members -%}
+{{ member.name }} ({{ member.affiliation }})<br>
+{%- endfor %}
+
+### Honorary and Ex-officio Members (non-voting)
+
+{%- for member in committee_members -%}
+  {%- if member.steering_role == "Honorary member" or member.steering_role == "Ex-officio member" -%}
+{{ member.name }} ({{ member.affiliation }})<br>
+  {%- endif -%}
 {%- endfor %}
