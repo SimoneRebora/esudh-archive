@@ -7,7 +7,7 @@ toc_sticky: true
 toc_icon: "calendar"
 ---
 ---
-The European Summer University in Digital Humanities "Culture and Technology" (ESU DH C&T) is led by a Steering Committee composed of six elected members (staying in charge for two years), a representative of the current and previous host institution, a student representative, and a series of invited ex-officio and honorary members. 
+The European Summer University in Digital Humanities "Culture and Technology" (ESU DH C&T) is led by a Steering Committee composed of six elected members (staying in charge for two years and coordinated by a chair and a vice-chair), a representative of the current and previous host institution, a student representative, all of which have voting rights, and a series of invited ex-officio and honorary members (non-voting). 
 
 ### Chairs
 
