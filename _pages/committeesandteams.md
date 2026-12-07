@@ -11,18 +11,18 @@ The European Summer University in Digital Humanities "Culture and Technology" (E
 
 ### Chairs
 
-{% assign committee_members = site.data.instructors | where: "steering", true | where: "steering_role", "Chair" | sort: "surname" %}
+{% assign committee_members = site.data.instructors | where: "steering", true | where: "steering_role", "chair" | sort: "surname" %}
 {%- for member in committee_members -%}
-{{ member.name }} - Chair ({{ member.affiliation }})<br>
+{{ member.name }} — *Chair* ({{ member.affiliation }})<br>
 {%- endfor %}
-{% assign committee_members = site.data.instructors | where: "steering", true | where: "steering_role", "Vice chair" | sort: "surname" %}
+{% assign committee_members = site.data.instructors | where: "steering", true | where: "steering_role", "vice-chair" | sort: "surname" %}
 {%- for member in committee_members -%}
-{{ member.name }} - Vice-chair ({{ member.affiliation }})<br>
+{{ member.name }} — *vice-chair* ({{ member.affiliation }})<br>
 {%- endfor %}
 
 ### Elected Members
 
-{% assign committee_members = site.data.instructors | where: "steering", true | where: "steering_role", "Elected member" | sort: "surname" %}
+{% assign committee_members = site.data.instructors | where: "steering", true | where: "steering_role", "elected member" | sort: "surname" %}
 {%- for member in committee_members -%}
 {{ member.name }} ({{ member.affiliation }})<br>
 {%- endfor %}
@@ -36,7 +36,7 @@ The European Summer University in Digital Humanities "Culture and Technology" (E
 
 ### Student Representative
 
-{% assign committee_members = site.data.instructors | where: "steering", true | where: "steering_role", "Student representative" | sort: "surname" %}
+{% assign committee_members = site.data.instructors | where: "steering", true | where: "steering_role", "student representative" | sort: "surname" %}
 {%- for member in committee_members -%}
 {{ member.name }} ({{ member.affiliation }})<br>
 {%- endfor %}
@@ -45,7 +45,7 @@ The European Summer University in Digital Humanities "Culture and Technology" (E
 
 {% assign committee_members = site.data.instructors | where: "steering", true | sort: "surname" %}
 {%- for member in committee_members -%}
-  {%- if member.steering_role == "Honorary member" or member.steering_role == "Ex-officio member" -%}
-{{ member.name }} - {{ member.steering_role }} ({{ member.affiliation }})<br>
+  {%- if member.steering_role == "honorary member" or member.steering_role == "ex-officio member" -%}
+{{ member.name }} — *{{ member.steering_role }}* ({{ member.affiliation }})<br>
   {%- endif -%}
 {%- endfor %}
