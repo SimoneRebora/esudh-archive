@@ -11,6 +11,7 @@ The European Summer University in Digital Humanities "Culture and Technology" (E
 - six elected members (staying in charge for two years), from whom the chairs are selected;
 - a representative of the current and previous host institution;
 - a student representative.
+
 The Committee also includes invited ex-officio and honorary members, who do not have voting rights.
 
 ### Chairs
