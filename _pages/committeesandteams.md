@@ -9,7 +9,7 @@ toc_icon: "calendar"
 ---
 The European Summer University in Digital Humanities "Culture and Technology" (ESU DH C&T) is led by a Steering Committee, which operates under the [ESU Governance Protocol](https://drive.google.com/file/d/1uAW2OtLodLHDrFdrWfAtlsudTWoiPX9F/view?usp=sharing). Its voting members are:  
 - six elected members (staying in charge for two years), from whom the chairs are selected;
-- a representative of the current and previous host institution;
+- a representative of the current and previous Local Organizing Committee (LO);
 - a student representative.
 
 The Committee also includes invited ex-officio and honorary members, who do not have voting rights.
@@ -32,7 +32,7 @@ The Committee also includes invited ex-officio and honorary members, who do not 
 {{ member.name }} ({{ member.affiliation }})<br>
 {%- endfor %}
 
-### Local Organizer Representatives
+### LO Representatives
 
 {% assign committee_members = site.data.instructors | where: "steering", true | where: "steering_role", "ESU LO" | sort: "surname" %}
 {%- for member in committee_members -%}
